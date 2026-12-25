@@ -1,3 +1,10 @@
+## <small>2.4.1 (2026-12-25)</small>
+
+* chore(license): relicense under MPL-2.0
+* docs: installation instructions use the scoped registries and the current version
+* ci: publish workflow copied from the shared template
+
+
 ## <small>2.4.0 (2026-08-02)</small>
 
 * feat(ui): let UIManagerConfig assign a renderer to the Overlay UI camera ([75837a3](https://github.com/serhii-chechui/HephaestusUI/commit/75837a3))

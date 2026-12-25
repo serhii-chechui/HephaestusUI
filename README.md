@@ -34,12 +34,24 @@ Optional define symbols picked up by the package:
 
 ## Installation
 
-Add the package to `Packages/manifest.json`:
+Add the scoped registries to `Packages/manifest.json`, then add the package:
 
 ```json
 {
+  "scopedRegistries": [
+    {
+      "name": "WTFGames",
+      "url": "https://upm.wtfgames.com.ua/",
+      "scopes": ["com.wtfgames.hephaestus"]
+    },
+    {
+      "name": "package.openupm.com",
+      "url": "https://package.openupm.com",
+      "scopes": ["com.svermeulen.extenject"]
+    }
+  ],
   "dependencies": {
-    "com.wtfgames.hephaestus.ui": "2.2.1"
+    "com.wtfgames.hephaestus.ui": "2.4.1"
   }
 }
 ```
@@ -126,4 +138,7 @@ an assembly definition under `Assets/<ProductName>/UI/<WidgetName>/`, and regist
 
 ## License
 
-See [LICENSE.md](LICENSE.md).
+Copyright (C) 2021-2026 Serhii Chechui (WTFGames).
+
+Hephaestus UI is licensed under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/)
+(`MPL-2.0`). See [LICENSE.md](LICENSE.md) for the full text.
